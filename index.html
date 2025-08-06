@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Güveniyor musun?</title>
+  <style>
+    body {
+      background-color: yellow;
+      color: black;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 150px;
+    }
+    button {
+      font-size: 24px;
+      padding: 20px 40px;
+      margin: 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+    #yesButton {
+      background-color: red;
+      color: white;
+    }
+    #noButton {
+      background-color: blue;
+      color: white;
+    }
+    #message {
+      margin-top: 40px;
+      font-size: 30px;
+      color: darkgreen;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bana güveniyor musun?</h1>
+  <button id="yesButton">Güveniyorum</button>
+  <button id="noButton">Güvenmiyorum</button>
+  <div id="message">Teşekkür ederim ❤️</div>
+
+  <script>
+    let yesButton = document.getElementById("yesButton");
+    let noButton = document.getElementById("noButton");
+    let message = document.getElementById("message");
+
+    let size = 24;
+
+    noButton.addEventListener("click", function() {
+      size += 10;
+      yesButton.style.fontSize = size + "px";
+    });
+
+    yesButton.addEventListener("click", function() {
+      message.style.display = "block";
+    });
+  </script>
+</body>
+</html>
